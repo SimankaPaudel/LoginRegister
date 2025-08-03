@@ -1,0 +1,17 @@
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Service.deps.json
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Service.dll
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Service.pdb
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Helper.dll
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Models.dll
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Helper.pdb
+C:\A easy\GhareluKaam2.0\API\Service\bin\Debug\net8.0\Models.pdb
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.dll
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\refint\Service.dll
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\Service.pdb
+C:\A easy\GhareluKaam2.0\API\Service\obj\Debug\net8.0\ref\Service.dll

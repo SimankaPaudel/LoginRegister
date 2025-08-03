@@ -1,0 +1,549 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\A easy\\GhareluKaam2.0\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|c:\\a easy\\gharelukaam2.0\\api\\helper\\dapper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|solutionrelative:helper\\dapper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\registrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\blogcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\blogcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\blogtagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\blogtagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\blogtagsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\blogtagsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\blogcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\blogcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\blogcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\blogcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\iblogcategoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\iblogcategoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\blogposttagsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\blogposttagsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\services\\blogpostsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\services\\blogpostsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\blogposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\blogposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|c:\\a easy\\gharelukaam2.0\\api\\helper\\dapper\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|solutionrelative:helper\\dapper\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\iblogposttagsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\iblogposttagsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\blogposttags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\blogposttags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|c:\\a easy\\gharelukaam2.0\\api\\helper\\xmlconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|solutionrelative:helper\\xmlconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|c:\\a easy\\gharelukaam2.0\\api\\helper\\helper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{778437E6-44F3-4153-84F6-45920614DF06}|Helper\\Helper.csproj|solutionrelative:helper\\helper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\pathconstant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\pathconstant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\controllers\\blogposttagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\controllers\\blogposttagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\model\\blogtags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\model\\blogtags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\iblogpostsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\iblogpostsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\interface\\iblogtagsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\interface\\iblogtagsinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|c:\\a easy\\gharelukaam2.0\\api\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B02F9DA7-496E-436E-8777-C9D110171234}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|c:\\a easy\\gharelukaam2.0\\api\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E7E34DC2-7C0F-4EE9-BF4A-C1F77C79516A}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|c:\\a easy\\gharelukaam2.0\\api\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E92396BE-AFAC-468C-BF81-43F41361E4A2}|Models\\Models.csproj|solutionrelative:models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "API\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T04:55:14.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "API\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T04:40:29.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistrationService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\RegistrationService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\RegistrationService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\RegistrationService.cs",
+              "RelativeToolTip": "Service\\Services\\RegistrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T04:18:25.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IUserInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IUserInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IUserInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\IUserInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:20:01.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\LoginService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\LoginService.cs",
+              "RelativeToolTip": "Service\\Services\\LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:30:56.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:18:09.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BlogCategoryController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogCategoryController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\BlogCategoryController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogCategoryController.cs",
+              "RelativeToolTip": "API\\Controllers\\BlogCategoryController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T10:46:59.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\User.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\User.cs",
+              "RelativeToolTip": "Models\\Model\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:08:59.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BlogPostsController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogPostsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\BlogPostsController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogPostsController.cs",
+              "RelativeToolTip": "API\\Controllers\\BlogPostsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T05:26:57.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dbhelper.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Dapper\\Dbhelper.cs",
+              "RelativeDocumentMoniker": "Helper\\Dapper\\Dbhelper.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Dapper\\Dbhelper.cs",
+              "RelativeToolTip": "Helper\\Dapper\\Dbhelper.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAASwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:09:37.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ILoginInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\ILoginInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\ILoginInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\ILoginInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\ILoginInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:58:07.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BlogCategory.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogCategory.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\BlogCategory.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogCategory.cs",
+              "RelativeToolTip": "Models\\Model\\BlogCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:34:59.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogTagsController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogTagsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\BlogTagsController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogTagsController.cs",
+              "RelativeToolTip": "API\\Controllers\\BlogTagsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T06:12:46.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlogCategoryService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogCategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\BlogCategoryService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogCategoryService.cs",
+              "RelativeToolTip": "Service\\Services\\BlogCategoryService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:46:24.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBlogCategoryInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogCategoryInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IBlogCategoryInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogCategoryInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\IBlogCategoryInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:45:59.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BlogPosts.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogPosts.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\BlogPosts.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogPosts.cs",
+              "RelativeToolTip": "Models\\Model\\BlogPosts.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:38:20.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BlogTagsService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogTagsService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\BlogTagsService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogTagsService.cs",
+              "RelativeToolTip": "Service\\Services\\BlogTagsService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T05:13:00.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DbConn.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Dapper\\DbConn.cs",
+              "RelativeDocumentMoniker": "Helper\\Dapper\\DbConn.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Dapper\\DbConn.cs",
+              "RelativeToolTip": "Helper\\Dapper\\DbConn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:11:04.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BlogPostTags.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogPostTags.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\BlogPostTags.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogPostTags.cs",
+              "RelativeToolTip": "Models\\Model\\BlogPostTags.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:32:11.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BlogPostsService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogPostsService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\BlogPostsService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogPostsService.cs",
+              "RelativeToolTip": "Service\\Services\\BlogPostsService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:56:20.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BlogPostTagsService.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogPostTagsService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\BlogPostTagsService.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Services\\BlogPostTagsService.cs",
+              "RelativeToolTip": "Service\\Services\\BlogPostTagsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:39:40.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T09:16:19.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IBlogPostTagsInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogPostTagsInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IBlogPostTagsInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogPostTagsInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\IBlogPostTagsInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:38:02.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "XmlConverter.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\XmlConverter.cs",
+              "RelativeDocumentMoniker": "Helper\\XmlConverter.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\XmlConverter.cs",
+              "RelativeToolTip": "Helper\\XmlConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:22:15.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PathConstant.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\PathConstant.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\PathConstant.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\PathConstant.cs",
+              "RelativeToolTip": "Models\\Model\\PathConstant.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:07:26.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Helper.csproj",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Helper.csproj",
+              "RelativeDocumentMoniker": "Helper\\Helper.csproj",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Helper\\Helper.csproj",
+              "RelativeToolTip": "Helper\\Helper.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-22T08:22:21.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BlogPostTagsController.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogPostTagsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\BlogPostTagsController.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\Controllers\\BlogPostTagsController.cs",
+              "RelativeToolTip": "API\\Controllers\\BlogPostTagsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:57:39.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BlogTags.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogTags.cs",
+              "RelativeDocumentMoniker": "Models\\Model\\BlogTags.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Model\\BlogTags.cs",
+              "RelativeToolTip": "Models\\Model\\BlogTags.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:15:22.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IBlogPostsInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogPostsInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IBlogPostsInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogPostsInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\IBlogPostsInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:54:21.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IBlogTagsInterface.cs",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogTagsInterface.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IBlogTagsInterface.cs",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Interface\\IBlogTagsInterface.cs",
+              "RelativeToolTip": "Service\\Interface\\IBlogTagsInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T04:50:43.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "API.csproj",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-23T06:18:01.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Service.csproj",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Service.csproj",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Service\\Service.csproj",
+              "RelativeToolTip": "Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-22T09:44:12.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Models.csproj",
+              "DocumentMoniker": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Models.csproj",
+              "RelativeDocumentMoniker": "Models\\Models.csproj",
+              "ToolTip": "C:\\A easy\\GhareluKaam2.0\\API\\Models\\Models.csproj",
+              "RelativeToolTip": "Models\\Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-22T09:08:04.845Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

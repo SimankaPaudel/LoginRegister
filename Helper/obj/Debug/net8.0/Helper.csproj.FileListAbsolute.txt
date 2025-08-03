@@ -1,0 +1,12 @@
+C:\A easy\GhareluKaam2.0\API\Helper\bin\Debug\net8.0\Helper.deps.json
+C:\A easy\GhareluKaam2.0\API\Helper\bin\Debug\net8.0\Helper.dll
+C:\A easy\GhareluKaam2.0\API\Helper\bin\Debug\net8.0\Helper.pdb
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.csproj.AssemblyReference.cache
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.GeneratedMSBuildEditorConfig.editorconfig
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.AssemblyInfoInputs.cache
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.AssemblyInfo.cs
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.csproj.CoreCompileInputs.cache
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.dll
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\refint\Helper.dll
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\Helper.pdb
+C:\A easy\GhareluKaam2.0\API\Helper\obj\Debug\net8.0\ref\Helper.dll
